@@ -1,0 +1,1 @@
+"Sarah keeps bugging me about the tour. She doesn't get it. I'm heading to Rotterdam to see the Cube Houses(Kijk-Kubus). If I go dark, tell @The_Kube_Keeper I found the 'Lost Luggage' and I'm moving 100m North. Peace out. — JJ"
